@@ -1,6 +1,6 @@
 {
   "name": "prisma",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Prisma Postgres (managed PostgreSQL) and Prisma Compute (TypeScript app hosting) in Cursor: the hosted Prisma MCP server for databases and deployed apps, plus Prisma 8 ORM and Prisma Composer skills. Needs a Prisma account; the MCP server does not upload code.",
   "author": {
     "name": "Prisma",
