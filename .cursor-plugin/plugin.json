@@ -1,7 +1,7 @@
 {
   "name": "prisma",
-  "version": "1.0.2",
-  "description": "Prisma Postgres (managed PostgreSQL) and Prisma Compute (TypeScript app hosting) in Cursor: the hosted Prisma MCP server for databases and deployed apps, plus Prisma 8 ORM and Prisma Composer skills. Needs a Prisma account; the MCP server does not upload code.",
+  "version": "1.0.3",
+  "description": "Prisma Postgres (managed PostgreSQL) and Prisma Compute (TypeScript app hosting) in Cursor: the hosted Prisma MCP server for databases and deployed apps, plus Prisma Postgres setup, Prisma 8 ORM and Prisma Composer skills. Need a Postgres database now? The setup skill runs npx create-db, with no account. The MCP server needs a Prisma account and does not upload code.",
   "author": {
     "name": "Prisma",
     "email": "support@prisma.io"
